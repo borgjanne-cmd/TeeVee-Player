@@ -2,6 +2,82 @@
 
 Tämä tiedosto sisältää TeeVee Player -sovelluksen käyttäjälle näkyvät muutokset ja parannukset versiosta 1.0.1 alkaen.
 
+## [2.0.4] - 2026-12-14
+
+### 🇫🇮 Suomi
+- **Microsoft Store -julkaisu ja selkeä Ilmainen + Pro -malli:**
+  - TeeVee Player on nyt saatavilla virallisesti Microsoft Storesta allekirjoitettuna Windows-pakettina (ei SmartScreen-varoituksia) ja automaattisilla Store-päivityksillä.
+  - Ilmaisversio sisältää 1 oman soittolistan (M3U / M3U8 / Xtream Codes) demolistan lisäksi, 1 XMLTV-ohjelmaoppaan, suoran TV:n, elokuvat, sarjat, 7 päivän arkiston, sisäänrakennetut tekstitykset sekä varmuuskopioinnin ja palautuksen.
+  - Valinnainen kertamaksullinen **TeeVee Player Pro** -päivitys sovelluksen sisältä (sidottu Microsoft-tiliisi, ei kuukausimaksuja) avaa rajattomat soittolistat ja XMLTV-lähteet, monikanavaisen TV-oppaan (Multi-EPG), kanavien ja ryhmien mukautuksen sekä PIN-lukon, paikallisen DVR-tallennuksen, Kuva kuvassa -kaksoistoiston (PiP), Chromecast-suoratoiston tekstityksillä sekä OpenSubtitles-tekstityshaun.
+- **Ikkunoiden muistaminen ja sujuvampi toisto:**
+  - Pääikkuna ja laaja TV-opas (Multi-EPG) muistavat nyt automaattisesti valitsemasi koon, sijainnin ja maksimointitilan käynnistysten välillä.
+  - Hiiren kursori piiloutuu automaattisesti videokuvan päältä hallintapalkkien häivyttyä, ja välilyöntipikanäppäin (`Välilyönti`) keskeyttää ja jatkaa toistoa luotettavasti myös toistoikkunan hallintapalkin ollessa piilossa tai kanavan avaamisen jälkeen.
+- **Ohjelmaopas, varmuuskopiointi ja viimeistely:**
+  - Ohjelmaopas tukee nyt kanava-aliaksia entistä tarkempaan ohjelmatietojen yhdistämiseen.
+  - Soittolistojen ja asetusten `.json`-varmuuskopiointi palauttaa nyt luotettavasti myös kanavien ja ryhmien mukautetun järjestyksen.
+  - Pikavalikon *Hallitse soittolistoja* -toiminto avaa nyt suoraan oikean hallintanäkymän, ikkunan tumma otsikkopalkki sulautuu työpöydän ilmeeseen ja englanninkielisen tilan puuttuvien kuvausten ilmoitukset on korjattu oikeakielisiksi.
+
+### 🇸🇪 Svenska
+- **Microsoft Store-lansering och tydlig Gratis + Pro-modell:**
+  - TeeVee Player finns nu officiellt i Microsoft Store som ett signerat Windows-paket (utan SmartScreen-varningar) och med automatiska uppdateringar via Store.
+  - Gratisversionen inkluderar 1 egen spellista (M3U / M3U8 / Xtream Codes) utöver demolistan, 1 XMLTV-programguide, direktsänd TV, filmer, serier, 7 dagars arkiv, inbyggda undertexter samt säkerhetskopiering och återställning.
+  - En valfri engångsuppgradering till **TeeVee Player Pro** i appen (kopplad till ditt Microsoft-konto, inga prenumerationer) låser upp obegränsade spellistor och XMLTV-källor, flerkanalig TV-guide (Multi-EPG), kanalanpassning och PIN-lås, lokal DVR-inspelning, Bild-i-bild (PiP), Chromecast med undertexter samt OpenSubtitles-sökning.
+- **Fönsterminne och smidigare uppspelning:**
+  - Huvudfönstret och den breda TV-guiden (Multi-EPG) kommer nu automatiskt ihåg senast använda storlek, position och maximerat läge mellan starter.
+  - Muspekaren döljs automatiskt över videon när kontrollerna tonas ut, och mellanslagstangenten (`Space`) pausar och återupptar uppspelningen tillförlitligt även när kontrollfältet är dolt eller direkt efter att en kanal startats.
+- **Programguide, säkerhetskopiering och finputsning:**
+  - TV-guiden stöder nu kanalalias för ännu bättre matchning av programinformation.
+  - Säkerhetskopiering och återställning (`.json`) bevarar och återställer nu även anpassad kanal- och gruppordning.
+  - Snabbvalet *Hantera spellistor* öppnar nu rätt vy i inställningarna, fönstrets mörka namnlist passar bättre till temat och kvarvarande översättningsdetaljer i engelskt läge har åtgärdats.
+
+### 🇬🇧 English
+- **Microsoft Store Release & Clear Free + Pro Model:**
+  - TeeVee Player is now officially available on Microsoft Store as a signed Windows package (no SmartScreen warnings) with seamless Microsoft Store updates.
+  - The Free version includes 1 custom playlist (M3U / M3U8 / Xtream Codes) alongside the demo list, 1 XMLTV EPG source, Live TV, Movies, Series, 7-day Catchup, built-in subtitles, and backup/restore.
+  - The optional one-time **TeeVee Player Pro** upgrade inside the app (tied to your Microsoft account, no subscriptions) unlocks unlimited playlists and XMLTV sources, Multi-Channel EPG timeline, channel customization and PIN lock, local DVR recording, Picture-in-Picture (PiP), Chromecast streaming with subtitles, and OpenSubtitles search.
+- **Window Memory & Smoother Playback Controls:**
+  - Both the main window and the Multi-Channel TV Guide (EPG) window now automatically remember your preferred size, position, and maximized state across restarts.
+  - The mouse cursor now auto-hides over active video when playback controls fade out, and pressing `Space` reliably pauses and resumes playback even while controls are hidden or immediately after starting a channel.
+- **EPG Matching, Backup Restore & Polish:**
+  - EPG matching now supports channel aliases for improved program guide accuracy.
+  - JSON backup export and restore now reliably restores custom channel and group ordering even onto an empty database.
+  - Fixed the *Manage Playlists* quick menu shortcut to open the correct settings tab, matched the Windows title bar to the dark theme, and fixed remaining English-mode fallback text localization.
+
+## [1.4.2] - 2026-11-28
+
+### 🇫🇮 Suomi
+- **Yhden yhteyden tilien suoja tallennuksen aikana (Xtream):**
+  - Sovellus tunnistaa nyt automaattisesti Xtream-tilin salliman samanaikaisten yhteyksien määrän.
+  - Jos tilisi sallii vain yhden yhteyden ja tallennus on käynnissä, sovellus varoittaa ennen toisen kanavan, elokuvan, sarjan, arkiston tai Kuva kuvassa -ikkunan avaamista ja antaa mahdollisuuden joko perua vaihdon tai lopettaa tallennuksen hallitusti ennen vaihtoa. Tallennettavan kanavan katselu onnistuu edelleen normaalisti.
+- **Luotettavammat peräkkäiset ja ajastetut DVR-tallennukset:**
+  - Korjattu ongelma, jossa peräkkäiset ajastukset jäivät käynnistymättä edellisen ohjelman jälkimarginaalin vuoksi. Peräkkäisissä ajastuksissa edellisen tallennuksen lisäaika jätetään nyt pois, jotta seuraava ohjelma alkaa täsmällisesti ajallaan.
+  - Jos käynnissä on toisen kanavan varsinainen ohjelma tai manuaalinen tallennus, uusi ajastus jää odottamaan vuoroaan jonoon ja käynnistyy automaattisesti heti edellisen päätyttyä.
+- **Yhtenäiset tallenteet ja parempi häiriönsieto:**
+  - Lyhyiden yhteyskatkosten jälkeen tallennus jatkuu nyt saumattomasti samaan videotiedostoon sen sijaan, että tallenne pilkkoutuisi useisiin erillisiin osatiedostoihin.
+  - Tilapäisissä palvelinvirheissä ja ruuhkatilanteissa tallennus yrittää yhdistää uudelleen automaattisesti, eikä epäonnistuneista yrityksistä jää enää tyhjiä tiedostoja tallennuskansioon.
+
+### 🇸🇪 Svenska
+- **Skydd för konton med en samtidig anslutning under inspelning (Xtream):**
+  - Programmet känner nu automatiskt av hur många samtidiga anslutningar ditt Xtream-konto tillåter.
+  - Om ditt konto endast tillåter en anslutning och en inspelning pågår varnar programmet innan du byter till en annan kanal, film, serie, arkivström eller bild-i-bild-fönster, så att du kan välja att avbryta bytet eller avsluta inspelningen först. Att titta på den kanal som spelas in fungerar som vanligt.
+- **Tillförlitligare på varandra följande och schemalagda DVR-inspelningar:**
+  - Åtgärdat ett problem där på varandra följande schemalagda inspelningar inte startade på grund av föregående programs eftermarginal. Vid direkt efterföljande scheman avslutas föregående inspelning utan marginal så att nästa program startar i tid.
+  - Om en manuell inspelning eller ett annat programs sändning fortfarande pågår väntar nästa schema i kö och startar automatiskt så snart den aktiva inspelningen är klar.
+- **Sammanhängande inspelningsfiler och bättre feltålighet:**
+  - Efter korta anslutningsavbrott fortsätter inspelningen nu sömlöst i samma videofil i stället för att delas upp i flera separata delfiler.
+  - Vid tillfälliga serverfel försöker inspelningen automatiskt återansluta, och misslyckade försök lämnar inte längre tomma filer i inspelningsmappen.
+
+### 🇬🇧 English
+- **Single-connection protection during recording (Xtream):**
+  - The app now automatically detects the maximum number of simultaneous connections allowed by your Xtream account.
+  - When your account allows only 1 connection and a recording is active, the app prompts you before switching to another channel, movie, series, catch-up stream, or Picture-in-Picture window, letting you either cancel or cleanly stop the recording first. Watching the channel currently being recorded continues to work normally.
+- **More reliable back-to-back and scheduled DVR recordings:**
+  - Fixed an issue where consecutive scheduled recordings failed to start because of the previous program's post-padding. Back-to-back schedules now omit the extra padding so the next recording starts right on time.
+  - If another channel's main program or a manual recording is still in progress, the upcoming schedule remains queued and starts automatically as soon as the active recording finishes.
+- **Single-file recovery and improved resilience:**
+  - After brief stream interruptions, recording now resumes seamlessly into the same video file instead of splitting into multiple separate part files.
+  - Temporary server busy responses are automatically retried, and failed connection attempts no longer leave empty files behind in the recordings folder.
+
 ## [1.4.1] - 2026-11-26
 
 ### 🛡️ VirusTotal Clean Scan Report
