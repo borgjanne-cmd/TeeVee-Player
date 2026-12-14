@@ -1,162 +1,164 @@
+<div align="center">
+
+<img src="docs/screenshots/icon.png" width="84" height="84" alt="TeeVee Player Logo" />
+
 # TeeVee Player – Käyttöönotto- ja pikaopas
 
-Yksinkertainen opas oman IPTV-soittolistan lisäämiseen, hallintaan ja TeeVee Playerin käyttöön.
+Selkeä opas TeeVee Playerin asentamiseen Microsoft Storesta, oman IPTV-soittolistan lisäämiseen ja sovelluksen ominaisuuksiin.
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Hanki%20sovellus-0284c7?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9P408HBRG545)
+[![Alusta](https://img.shields.io/badge/Windows%2010%20%2F%2011-64--bit-0ea5e9?style=for-the-badge&logo=windows)](https://apps.microsoft.com/detail/9P408HBRG545)
+
+[🛒 **Hanki Microsoft Storesta**](https://apps.microsoft.com/detail/9P408HBRG545) &nbsp;&bull;&nbsp;
+[🌐 **Kotisivut**](https://teevee-player.netlify.app) &nbsp;&bull;&nbsp;
+[📝 **Muutosloki**](CHANGELOG.md) &nbsp;&bull;&nbsp;
+[🇬🇧 **In English**](README.md)
+
+</div>
 
 ---
 
-## 1. Sovelluksen käynnistäminen
+## Ilmainen vs. Pro (Kertamaksu Microsoft Storessa)
 
-1. Kaksoisnapsauta työpöydällä olevaa **TeeVee Player** -kuvaketta (tai etsi ja avaa **TeeVee Player** Windowsin Käynnistä-valikosta).
-2. Sovellus avautuu suoraan päänäkymään ja lataa aiemmin tallennetun soittolistasi.
+Voit käyttää TeeVee Playerin perusversiota **ilmaiseksi ilman mainoksia, seurantaa tai aikarajaa**. Halutessasi voit avata kaikki edistyneet työkalut **yhdellä pysyvällä kertamaksulla** suoraan sovelluksen sisältä Microsoft Storen kautta – ei kuukausimaksuja, ja lisenssi säilyy Microsoft-tililläsi kaikilla Windows-koneillasi.
+
+| Ominaisuus | Ilmainen perusversio | TeeVee Player Pro (Kertamaksu) |
+| :--- | :---: | :---: |
+| **Omat soittolistat (M3U / M3U8 URL, Tiedosto, Xtream Codes)** | 1 oma lista (+ demolistan korvaus) | **Rajattomasti soittolistoja** |
+| **XMLTV-ohjelmaopas (EPG)** | 1 lähde (Nyt / Seuraavaksi + taustapäivitys) | **Rajattomasti lähteitä + 7 vrk Monikanavaopas** |
+| **Live-TV, Elokuvat, Sarjat & 7 vrk Arkisto (Catchup)** | ✅ Sisältyy | ✅ Sisältyy |
+| **Pikahaku, Suosikit, Katseluhistoria & Toistomuisti** | ✅ Sisältyy | ✅ Sisältyy |
+| **Direct3D11 4K GPU-kiihdytys, F11-koko ruutu & F10-minisoitin** | ✅ Sisältyy | ✅ Sisältyy |
+| **Sisäänrakennetut tekstitykset (`DVB`, `Teletext`, `SRT`, `WebVTT`) & Trailerit** | ✅ Sisältyy | ✅ Sisältyy |
+| **Varmuuskopiointi ja palautus (`.json`, sis. kanavajärjestys)** | ✅ Sisältyy | ✅ Sisältyy |
+| **Monikanavainen EPG-aikajana (kuvat, juonikuvaukset, arkisto)** | — | ✅ **PRO** |
+| **Kanavien ja ryhmien mukautus (järjestely, nimeäminen, piilotus) & PIN-lukko** | — | ✅ **PRO** |
+| **Paikallinen Live-TV DVR-tallennus ja ajastus (`.ts`)** | — | ✅ **PRO** |
+| **Kuva kuvassa (PiP) -kaksoistoisto kelluvassa ikkunassa** | — | ✅ **PRO** |
+| **Chromecast / Google Cast -suoratoisto tekstityksillä** | — | ✅ **PRO** |
+| **OpenSubtitles-tekstityshaku lennosta** | — | ✅ **PRO** |
+| **Kaikki tulevat Pro-päivitykset ilman tilausmaksuja** | — | ✅ **Sisältyy** |
+
+> 💡 **Huom:** Microsoft Storen kautta tehtävät Pro-ostot toimivat ainoastaan **Microsoft Storesta asennetussa versiossa**.
+
+---
+
+## 1. Asennus ja sovelluksen käynnistäminen
+
+![TeeVee Player toistonäkymä](docs/screenshots/player_image1.png)
+
+1. **Asennus yhdellä klikkauksella:** Avaa [**TeeVee Player Microsoft Storessa**](https://apps.microsoft.com/detail/9P408HBRG545) ja napsauta **Hanki / Asenna**. Allekirjoitettu paketti sisältää valmiiksi LibVLC-moottorin ja kaikki koodekit – erillistä Java- tai VLC-asennusta ei tarvita.
+2. Käynnistä **TeeVee Player** Windowsin Käynnistä-valikosta.
+3. Sovellus avautuu suoraan päänäkymään, lataa tallennetun soittolistasi ja **muistaa automaattisesti viimeksi käyttämäsi ikkunan koon ja sijainnin** käynnistysten välillä.
 
 ---
 
 ## 2. Soittolistan lisääminen ja tallentaminen
 
 1. **Avaa lisäysikkuna:**
-   - Napsauta vasemman yläkulman sinistä **`+`** -painiketta (*Lisää soittolista*).
+   - Napsauta yläpalkin asetuksista (**Soittolistat ja asetukset**) tai vasemman yläkulman **`+`**-painikkeesta (*Lisää soittolista*).
 
-2. **Valitse soittolistan lähde (välilehti):**
-   - **M3U URL:** Valitse tämä, jos sait palveluntarjoajaltasi linkin (esim. `http://.../get.php?...` tai `.m3u8`). Liitä linkki kenttään.
-   - **Tiedosto (.m3u):** Valitse tämä, jos latasit soittolistatiedoston koneellesi. Paina **Selaa...** ja valitse tietokoneeltasi löytyvä `.m3u`- tai `.m3u8`-tiedosto.
-   - **Xtream Codes:** Valitse tämä, jos sinulla on palvelimen osoite, käyttäjätunnus ja salasana. Syötä tiedot niille varattuihin kenttiin. (Mukana on älykäs Xtream API -tuki, joka toimii suoraan myös palvelimilla, jotka estävät tavallisen M3U-latauksen).
+2. **Valitse soittolistan lähde:**
+   - **M3U URL:** Liitä palveluntarjoajaltasi saama linkki (esim. `http://.../get.php?...` tai `.m3u8`).
+   - **Tiedosto (.m3u):** Paina **Selaa...** ja valitse koneellasi oleva `.m3u`- tai `.m3u8`-tiedosto.
+   - **Xtream Codes:** Syötä palvelimen osoite, käyttäjätunnus ja salasana. Toimii suoraan sekä Live-TV:lle, elokuville, sarjoille että arkistolle.
 
 3. **Viimeistele asetukset:**
-   - Anna soittolistalle haluamasi nimi (esim. *Oma IPTV*).
-   - Valitse mitä sisältöjä tuodaan: **Live-TV**, **Elokuvat** ja/tai **Sarjat**.
-   - (Halutessasi voit syöttää myös erillisen XMLTV/EPG-ohjelmaoppaan verkko-osoitteen).
+   - Anna soittolistalle nimi (esim. *Oma IPTV*) ja valitse tuotavat sisällöt (**Live-TV**, **Elokuvat**, **Sarjat**).
+   - Halutessasi voit liittää myös erillisen XMLTV/EPG-ohjelmaoppaan osoitteen (Ilmaisversiossa 1 XMLTV-lähde, **`[PRO]`**-versiossa rajattomasti).
 
 4. **Tallenna:**
-   - Paina ikkunan alareunasta **"Tallenna ja tuo kanavat"**.
-   - Sovellus lataa kanavat, luo kategoriat ja tallentaa ne paikalliseen SQLite-tietokantaan. Latauksen jälkeen kanavalistasi avautuu heti käyttöön!
+   - Paina **"Tallenna ja tuo kanavat"**. Sovellus tuo kanavat ja kategoriat paikalliseen SQLite-tietokantaan heti katseltavaksi.
 
 ---
 
-## 3. Soittolistojen ja asetusten hallinta
+## 3. Soittolistojen, asetusten ja mukautusten hallinta
 
-Yläpalkin luettelokuvakkeesta (**Soittolistat ja asetukset**) aukeaa hallintakeskus:
-- **Aktiivisen listan valinta:** Voit tallentaa useita soittolistoja ja vaihtaa katseltavaa listaa lennosta yhdellä klikkauksella.
-- **Päivitä kanavat:** Voit päivittää soittolistan ja kanavat uudelleen palvelimelta milloin vain.
-- **Poista soittolista:** Voit siivota vanhentuneet soittolistat pois.
+Yläpalkin rataskuvakkeesta (**Asetukset ja soittolistat**) avautuu hallintakeskus:
 
-### Kanavien ja ryhmien muokkaus (Järjestely, piilotus ja lapsilukko)
-Hallintaikkunan toiselta välilehdeltä (**Kanavien ja ryhmien muokkaus**) voit räätälöidä kanavalistasi juuri mieleiseksesi:
-- **Järjestyksen muuttaminen:** 
-  - **Raahaamalla hiirellä:** Ota kiinni rivin vasemmassa reunassa olevasta 6-pisteen kahvasta (⠿) ja vedä kohde haluamaasi kohtaan. Kun viet kohteen listan ylä- tai alareunaan, lista rullaa automaattisesti mukana.
-  - **Siirtopainikkeilla:** Voit käyttää käteviä pikanappeja:
-    - **`⇤`**: Siirrä suoraan listan kärkeen (ensimmäiseksi)
-    - **`▲`**: Siirrä yksi pykälä ylöspäin
-    - **`▼`**: Siirrä yksi pykälä alaspäin
-    - **`⇥`**: Siirrä suoraan listan loppuun (viimeiseksi)
-  - **Vierityspalkki ("hissi"):** Pitkillä tuhansien kanavien listoilla voit tarttua oikean reunan hissiin ja vetää suoraan haluamaasi kohtaan.
-- **Uudelleennimeäminen:** Napsauta rivin oikean reunan **kynäkuvaketta** antaaksesi kanavalle tai ryhmälle oman selkeän nimen.
-- **Piilottaminen:** Napsauta **silmäkuvaketta** piilottaaksesi turhat kanavat tai ryhmät päänäkymästä. Piilotetut kohteet saa esiin "Näytä vain piilotetut" -valinnalla.
-- **Lapsilukko (PIN-koodi):**
-  - Aseta 4-numeroinen koodi välilehdellä **Lapsilukko (PIN)**.
-  - Napsauta minkä tahansa kanavan tai ryhmän **lukkokuvaketta** asettaaksesi lapsilukon. Lukitun kanavan katselu vaatii PIN-koodin syöttämisen.
-- **Oletusten palautus:** "Palauta oletukset" -painike palauttaa alkuperäiset nimet, järjestyksen ja näkyvyyden.
-- *Huom! Kaikki tekemäsi mukautukset tallennetaan paikalliseen tietokantaan, ja ne säilyvät täysin ennallaan myös soittolistan taustapäivitysten yhteydessä.*
+- **Aktiivisen listan vaihto `[PRO]`:** Ilmaisversiossa voit lisätä yhden oman soittolistan (ja korvata valmiin demolistan). **`[PRO]`**-versiossa voit tallentaa rajattomasti rinnakkaisia soittolistoja ja vaihtaa niitä suoraan yläpalkin pikavalikosta.
+- **Päivitä kanavat:** Päivitä soittolista ja EPG manuaalisesti milloin tahansa (listat päivittyvät myös automaattisesti taustalla).
+- **Varmuuskopiointi ja palautus (`.json`):** Voit viedä soittolistasi, asetuksesi sekä kanavien ja kategorioiden mukautetun järjestyksen kevyenä `.json`-varmuuskopiotiedostona ja palauttaa ne milloin tahansa myös tyhjään tietokantaan.
+
+### Kanavien ja ryhmien mukautus & Lapsilukko `[PRO]`
+
+![Kanavien ja ryhmien mukautus](docs/screenshots/settings_image4.png)
+
+Hallintaikkunan **Muokkaa kanavia ja ryhmiä** -välilehdellä voit räätälöidä listasi juuri mieleiseksesi:
+- **Järjestyksen muuttaminen:**
+  - **Raahaamalla hiirellä:** Tartu rivin vasemmassa reunassa olevaan 6-pisteen kahvaan (`⠿`) ja vedä kohde haluamaasi kohtaan (lista rullaa automaattisesti ylä- ja alareunassa).
+  - **Siirtopainikkeilla:** **`⇤`** (kärkeen), **`▲`** (ylös), **`▼`** (alas), **`⇥`** (loppuun).
+  - **Massatoiminnot:** Valitse useita rivejä (myös Shift-valinnalla) piilottaaksesi, siirtääksesi tai palauttaaksesi kohteita kerralla.
+- **Uudelleennimeäminen ja piilotus:** Napsauta rivin **kynäkuvaketta** nimetäksesi uudelleen tai **silmäkuvaketta** piilottaaksesi kohteen.
+- **Lapsilukko (PIN-koodi):** Aseta 4-numeroinen PIN välilehdellä *Lapsilukko (PIN)* ja lukitse halutut kanavat tai ryhmät lukkokuvakkeesta.
+- *Kaikki tekemäsi mukautukset tallennetaan paikallisesti, ja ne säilyvät tallessa myös soittolistojen taustapäivitysten sekä varmuuskopion palautuksen yli.*
 
 ---
 
 ## 4. Sovelluksen käyttö ja katselu
 
 ### A. Sisällön selaaminen ja kanavan valinta
-- **Sisältötyypit:** Valitse vasemman palkin yläreunasta katsottava tyyppi:
-  - **Live TV** (suorat tv-kanavat)
-  - **Elokuvat** (VOD-elokuvat)
-  - **Sarjat** (sarjat kausittain ja jaksoittain)
-  - **Arkisto** (Catchup-lähetykset taaksepäin, mikäli palveluntarjoajasi tukee tätä)
-- **Kategoriat:** Napsauta kategoriaa (esim. *Urheilu*, *Uutiset*, *Suomi*) rajataksesi näkyviä kanavia.
-- **Haku:** Kirjoita hakukenttään kanavan, ohjelman tai elokuvan nimi – hakutulos päivittyy heti reaaliajassa.
-- **Toiston aloitus:** Napsauta haluamaasi kanavaa listasta. Lähetys käynnistyy oikeanpuoleisessa toistoikkunassa.
+- **Sisältötyypit:** Valitse vasemmalta ylhäältä **Suorana (Live)**, **Elokuvat**, **Sarjat** tai **Arkisto**.
+- **Kategoriat ja reaaliaikainen haku:** Napsauta ryhmää tai kirjoita hakukenttään – kymmenien tuhansien kohteiden listat suodattuvat kirjoittaessasi ilman viivettä.
+- **Toisto:** Napsauta kanavaa listasta. Kursori piiloutuu videon päältä automaattisesti toiston UI:n häivyttyä.
 
 ### B. Suosikkikanavat
-- Lisää kanava suosikkeihin napsauttamalla kanavan nimen vieressä olevaa **tähtikuvaketta**.
-- Paina yläpalkin **tähtipainiketta** nähdäksesi vain suosikiksi merkitsemäsi kanavat.
+- Lisää kanava suosikkeihin **tähtikuvakkeesta** ja suodata suosikit näkyviin Suosikkikanavat-näkymästä.
 
 ### C. Toisto ja kuvan säätö
-- **Koko ruutu (Full Screen):**
-  - Paina **`F11`** tai kaksoisnapsauta videokuvaa siirtyäksesi reunattomaan koko ruudun tilaan.
-  - Poistu koko ruudun tilasta painamalla **`Esc`** tai **`F11`**.
-- **Äänenvoimakkuus:**
-  - Säädä liukusäätimestä tai näppäimillä **`Nuoli ylös`** / **`Nuoli alas`**.
-  - Pikamykistys: Napsauta kaiutinkuvaketta tai paina **`M`**.
-- **Kuvasuhde:** Voit avata kuvasuhdevalikon toistopalkin painikkeesta (*Oletus*, *16:9*, *4:3*, *16:10*, *21:9*, *Sovita ruutuun*) tai vaihtaa kuvasuhdetta suoraan näppäimellä **`C`**.
-- **Live-kanavien vaihto (Edellinen / Seuraava):**
-  - Kun katsot suoraa lähetystä (Live TV), toistopalkin kelausnappien paikalla näkyvät **Edellinen kanava** (`|◄`) ja **Seuraava kanava** (`►|`) -painikkeet.
-  - Painikkeet selaavat kanavia juuri siinä järjestyksessä kuin olet ne järjestänyt, ja kanavalista rullaa toiston mukana.
-  - Elokuvissa ja sarjoissa painikkeet toimivat normaalisti 10 sekunnin pikakelauksena.
+- **Koko ruutu:** Paina **`F11`**, **`F`** tai kaksoisnapsauta videokuvaa. Poistu painamalla **`Esc`** tai **`F11`**.
+- **Minisoitin:** Paina **`F10`** siirtyäksesi kompaktiin minisoittimeen.
+- **Äänenvoimakkuus:** Säädä liukusäätimestä tai näppäimillä **`Nuoli ylös / alas`**, ja mykistä painamalla **`M`**.
+- **Kuvasuhde:** Vaihda kuvasuhdetta alapalkista tai näppäimellä **`C`** (*Oletus*, *16:9*, *4:3*, *16:10*, *21:9*, *Sovita ruutuun*).
+- **Live-kanavien vaihto:** Alapalkin **`|◄`** ja **`►|`** -painikkeilla selaat kanavia omassa järjestyksessäsi; elokuvissa ja sarjoissa ne kelaavat 10 sekuntia taakse/eteen.
 
 ### D. Tekstitykset ja ääniraidat
-- **Kieliraidat:** Paina toistopalkin **Ääni**-painiketta tai paina **`A`** vaihtaaksesi selostuskieltä.
-- **Tekstitykset:** Paina **Tekstitys**-painiketta tai paina **`S`**:
-  - **Lähetyksen raidat & Oletuskieli (Oletus):** Valitse lähetyksen oma sisäinen DVB/tekstitysraita tai oletuskieli.
-  - **OpenSubtitles-haku:** Jos lähetyksessä ei ole valmista tekstitystä, hae tekstitykset toissijaisella välilehdellä automaattisesti suomeksi tai englanniksi.
-  - Säädä tarvittaessa tekstityksen ajoitusta painikkeilla `[-0.5s]` ... `[+0.5s]`.
+- **Kieliraidat:** Paina **Ääni**-painiketta tai näppäintä **`A`** vaihtaaksesi ääniraitaa.
+- **Sisäänrakennetut tekstitykset (Ilmainen):** Valitse lähetyksen omat **DVB-, Teletext-, SRT- tai WebVTT-tekstitykset** alapalkin **Tekstitys**-painikkeesta tai vaihda raitaa suoraan näppäimellä **`S`**. Mukana myös synkronointisäädin (`-0.5s` / `+0.5s`).
+- **OpenSubtitles-haku `[PRO]`:** Jos lähetyksessä tai elokuvassa ei ole omaa tekstitystä, hae ja lataa ulkoinen tekstitys lennosta suomeksi, ruotsiksi tai englanniksi OpenSubtitles-välilehdeltä.
 
-### E. Monikanavainen ohjelmaopas (Grid EPG)
-- **Oppaan avaaminen:** Kun valitset Live TV -näkymässä jonkin kanavaryhmän (esim. *Suomi* tai *Urheilu*), ryhmän otsikkoriville kappalemäärän (esim. *210 kpl*) viereen ilmestyy sininen **kalenterikuvake**. Napsauttamalla sitä ohjelmaopas aukeaa omaan erilliseen työpöytäikkunaansa.
-- **Rinnakkainen selaus ja aikataulut:**
-  - Yläpalkista voit valita haluamasi viikonpäivän (Tänään sekä seuraavat 6 vuorokautta).
-  - Ryhmän kaikki kanavat esitetään rinnakkaisina sarakkeina aikajärjestyksessä.
-  - **"Nyt"-pikanappi:** Rullaa näkymän välittömästi parhaillaan meneillään olevien ohjelmien kohdalle.
-  - **Esikatselukuvat:** Kuluvan ohjelman kortissa näytetään visuaalinen ohjelmakuva.
-  - **Ohjelman lisätiedot (i):** Klikkaamalla ohjelman info-kuvaketta avautuu popup-ikkuna, josta näet koko ohjelmakuvauksen (synopsis) ja tarkat kellonajat.
-  - **Kanavan vaihto taustalla:** Kaksoisnapsauttamalla ohjelmaa tai painamalla kanavan otsikon toistopainiketta pääikkuna siirtyy toistamaan kanavaa sulkematta opasikkunaa.
-  - **Sujuva selaus:** Voit siirtyä kanavissa sivusuunnassa reunan pikanuolilla (`<` ja `>`), hiiren rullalla tai alalaidan vierityspalkilla.
+### E. Monikanavainen ohjelmaopas (Multi-EPG) `[PRO]`
 
-### F. Kuva kuvassa (Picture-in-Picture) ja kahden lähetyksen rinnakkaistoisto
-- **Sivuikkunan avaaminen:** Voit siirtää katseltavan lähetyksen kelluvaan kuva kuvassa -ikkunaan toistopalkin **Kuva kuvassa** -kuvakkeesta. Pääikkuna vapautuu samalla toisen kanavan tai soittolistan katseluun.
-- **Aina päällimmäisenä työpöydällä:** Sivuikkuna pysyy muiden ikkunoiden päällä ja sitä voi vapaasti raahata hiirellä yläpalkista minne tahansa työpöydällä tai toiselle näytölle.
-- **Koon muuttaminen:**
-  - **Hiirellä venyttämällä:** Ota kiinni sivuikkunan oikean alakulman koonmuutoskahvasta (`///`) ja vedä ikkuna haluamaasi kokoon (`360×240` – `1280×800` px).
-  - **Pikakoon säädin:** Yläpalkin pikanappi (`⛶`) vaihtaa ikkunan koon yhdellä klikkauksella pienen (`480×330` px) ja kookkaamman (`720×480` px) välillä.
-- **Itsenäinen äänenhallinta:** Pääikkunalla ja sivuikkunalla on omat erilliset äänenvoimakkuuden ja mykistyksen säätimet. Sivuikkuna avautuu aina oletuksena mykistettynä, jolloin pääikkunan ääni kuuluu normaalisti ilman sekoittumista.
-- **Vaihda päittäin (Swap):** Klikkaamalla sivuikkunan tai pääikkunan yläpalkin **Vaihda päittäin** -painiketta (`⇄` tai näppäin **`S`**) pää- ja sivuikkunan lähetykset vaihtavat paikkaa keskenään saumattomasti ilman katselukohdan keskeytymistä.
-- **Pikanäppäimet sivuikkunalle (kun sivuikkuna on aktiivinen):**
-  - **`Välilyönti`**: Toisto / Tauko
-  - **`M`**: Mykistys päälle / pois
-  - **`S`**: Vaihda päittäin pääikkunan kanssa (Swap)
-  - **`Esc`**: Sulje sivuikkuna
+![Monikanavainen TV-opas](docs/screenshots/epg_image2.png)
 
-### G. Google Cast ja Chromecast (Lähetä televisioon)
-- **Laitteiden etsintä:** Kun toistat kanavaa, elokuvaa tai sarjaa, napsauta toistopalkin oikeassa yläkulmassa olevaa **Cast-kuvaketta** (lähettimen kuva). Sovellus etsii automaattisesti lähiverkostasi löytyvät Google Cast -laitteet (Chromecast, Android TV, Google TV, Nest Hub).
-- **Toiston siirto televisioon:** Napsauta haluamaasi laitetta listasta. Lähetys siirtyy toistumaan suoraan televisioruudulle.
-- **Tekstitykset:** Chromecast-suoratoistossa tekstityksen näkyminen vaatii tekstitystiedoston lataamisen OpenSubtitles-palvelusta (toistopalkin **Tekstitys**-painikkeesta). Sovelluksen sisäänrakennettu mediapalvelin muuntaa ladatun tekstityksen automaattisesti Chromecast-yhteensopivaksi (WebVTT) ja synkronoi sen suoraan televisioon viive- ja kokosäätöineen.
-- **Toiston ohjaus ja palautus:** Voit säätää äänenvoimakkuutta, keskeyttää toiston tai kelata suoraan TeeVee Playerista. Toiston voi palauttaa takaisin tietokoneelle napsauttamalla Cast-valikosta *"Katkaise yhteys"*.
+- **Oppaan avaaminen:** Napsauta Live-TV-ryhmän otsikkorivin sinistä **kalenterikuvaketta** avataksesi oppaan erilliseen työpöytäikkunaan (Ilmaisversiossa 1 XMLTV-lähde näyttää Nyt/Seuraavaksi-tiedot sivupalkissa; täysi rinnakkainen aikajanaopas ja useat lähteet vaativat **`[PRO]`**-lisenssin).
+- **7 päivän aikataulut & kuvakortit:** Valitse päivä yläpalkista, hyppää kuluvaan hetkeen **"Nyt"**-painikkeella, katso ohjelmakuvat ja synopsikset tai käynnistä eilisen arkisto-ohjelma yhdellä klikkauksella.
 
-### H. Paikallinen DVR-tallennus ja ajastus (valinnainen)
-- **Tallennuskansion määritys:** Valitse asetuksista kansio tallenteille ja halutessasi automaattinen lisäaika (0–10 min). Jos kansiota ei ole valittu, kaikki tallennuspainikkeet pysyvät piilossa.
-- **Pikakäynnistys ja samanaikainen katselu:** Aloita suoran lähetyksen tallennus yhdellä klikkauksella soittimen alapalkista, kanavan tiedoista tai TV-oppaasta. Voit katsoa ja tallentaa samaa kanavaa samanaikaisesti ilman katkoksia myös yhden yhteyden IPTV-tileillä.
-- **Ajastukset ja tallenteet:** Ajasta tulevia ohjelmia monikanavaisesta TV-oppaasta (`REC`-merkintä) ja katso valmiit tallenteet ryhmälistan kärjestä löytyvästä *Tallenteet*-näkymästä.
+### F. Kuva kuvassa (Picture-in-Picture) `[PRO]`
+- **Kaksoistoisto:** Siirrä lähetys kelluvaan, aina päällimmäisenä pysyvään pikkuruutuun toistonäkymän oikean yläkulman **PiP-kuvakkeesta**, ja katso pääikkunassa samalla toista kanavaa.
+- **Vapaa koko & itsenäinen ääni:** Venytä kulmakahvasta (`360×240` – `1280×800`) tai vaihda pikakokoa (`480×330` ↔ `720×480`). PiP avautuu mykistettynä omilla äänenvoimakkuussäätimillä.
+- **Vaihda päittäin (`⇄`):** Napsauta Swap-painiketta tai paina **`S`** PiP-ikkunan ollessa aktiivinen vaihtaaksesi kanavat päittäin pääikkunan kanssa.
+
+### G. Google Cast / Chromecast `[PRO]`
+- Napsauta yläkulman **Cast-kuvaketta** etsiäksesi lähiverkon Chromecast-, Android TV- ja Google TV -laitteet.
+- Voit liittää mukaan OpenSubtitles-tekstitykset, jotka muunnetaan automaattisesti Chromecast-yhteensopiviksi (WebVTT).
+
+### H. Paikallinen Live-TV DVR-tallennus ja ajastus `[PRO]`
+
+![Kanavatiedot, EPG ja DVR-tallennus](docs/screenshots/info_image3.png)
+
+- **Tallennuskansio:** Määritä asetuksista paikallinen tallennuskansio ja halutessasi automaattinen etu-/jälkiaika (0–10 min).
+- **Välitön tallennus & samanaikainen katselu:** Aloita suoran lähetyksen tallennus (`.ts`) alapalkin **Tallenna**-painikkeesta, kanavan infodialogista (*Tallenna ohjelma*) tai TV-oppaasta. Sisäänrakennettu striimirele mahdollistaa saman kanavan katselun ja tallentamisen yhtä aikaa katkoksitta.
+- **Ajastukset:** Ajasta tulevia ohjelmia Multi-EPG-oppaasta (`REC`) – Windowsin virransäästö estetään automaattisesti tallennuksen ajaksi.
 
 ---
 
 ## 5. Ohje, diagnostiikka ja lokitiedostot
 
 Jos kohtaat ongelmia toistossa tai soittolistan tuonnissa:
-1. Paina yläpalkin kysymysmerkkipainiketta (**`?`**).
-2. Valitse osio **Diagnostiikka ja tuki**:
-   - **Kansiokuvake**: Avaa Windowsin lokikansion (`%LOCALAPPDATA%\IPTV_windows\logs\`).
-   - **"Vie ZIP"**: Luo automaattisesti pakatun diagnostiikkaraportin tuelle toimitettavaksi. Tunnuksesi ja salasanasi on suojattu ja maskattu automaattisesti.
+1. Napsauta yläpalkin kysymysmerkkipainiketta (**`?`**).
+2. Avaa osio **Diagnostiikka ja tuki**:
+   - **Avaa lokikansio:** Avaa Windowsin lokikansion (`%LOCALAPPDATA%\TeeVeePlayer\logs\`).
+   - **Vie diagnostiikka (ZIP):** Pakkaa lokit ja järjestelmätiedot tukea varten. Kirjautumistunnukset ja salasanat on suojattu ja maskattu automaattisesti.
 
 ---
 
-## 6. Ohjelmistopäivitykset
+## 6. Ohjelmistopäivitykset (Microsoft Store)
 
-TeeVee Player sisältää helpon sisäänrakennetun päivitystoiminnon:
-1. **Päivitysten tarkistus:**
-   - Paina yläpalkin pilvipainiketta tai avaa Ohje-ikkunasta **Tarkista päivitykset**.
-   - Sovellus tarkistaa virallisesta julkaisukanavasta, onko uudempaa versiota saatavilla.
-   - Voit myös avata virallisen lataussivun selaimessa painikkeesta **Lataussivu**.
-2. **Päivityksen asentaminen:**
-   - Jos uusi versio löytyy, näet muutoslokin ja voit valita:
-     - **Lataa ja asenna nyt**: Sovellus lataa asennuspaketin ja asentaa sen automaattisesti käynnistäen sovelluksen uudelleen.
-     - **Päivitä myöhemmin**: Voit jatkaa katselua ja päivittää halutessasi vasta myöhemmin.
-3. **Automaattinen tarkistus:**
-   - Päivitysikkunassa voit kytkeä päälle tai pois asetuksen *"Tarkista päivitykset automaattisesti käynnistyksen yhteydessä"*.
-   - Kun asetus on päällä, yläpalkkiin ilmestyy hienovarainen ilmoitusbadge vain silloin, kun uusi versio on oikeasti saatavilla.
+Microsoft Store -versiossa päivitykset hoituvat täysin automaattisesti ja turvallisesti ilman erillisiä asennustiedostoja:
+1. **Automaattiset päivitykset:** Microsoft Store pitää sovelluksen ajan tasalla taustalla ja huolehtii allekirjoitetuista paketeista.
+2. **Sovelluksen sisäinen ilmoitus:** TeeVee Player tarkistaa käynnistyessään myös suoraan Store-päivitykset ja näyttää yläpalkin pilvipainikkeessa merkin (`!`), kun uusi versio on saatavilla.
+3. **Asennus yhdellä napsautuksella:** Voit käynnistää Store-päivityksen suoraan päivitysikkunasta – kaikki soittolistasi, suosikkisi, kanavajärjestyksesi ja asetuksesi säilyvät täysin tallessa.
 
 ---
 
@@ -164,12 +166,35 @@ TeeVee Player sisältää helpon sisäänrakennetun päivitystoiminnon:
 
 | Näppäin | Toiminto |
 | :--- | :--- |
-| **`F11`** / Kaksoisklikkaus | Koko ruudun tila päälle / pois |
-| **`Esc`** | Poistu koko ruudun tilasta tai sulje sivuikkuna |
+| **`F11`** / **`F`** / Kaksoisklikkaus | Koko ruudun tila päälle / pois |
+| **`F10`** | Kompakti minisoitin päälle / pois |
+| **`Esc`** | Poistu koko ruudusta / minisoittimesta, sulje dialogi tai PiP-ikkuna |
 | **`Välilyönti`** / **`K`** | Toista / Tauko |
 | **`Nuoli vasen / oikea`** (tai **`J`** / **`L`**) | Kelaa 10 sekuntia taaksepäin / eteenpäin |
 | **`Nuoli ylös / alas`** | Äänenvoimakkuus +5 % / -5 % |
 | **`M`** | Mykistys päälle / pois |
 | **`C`** | Vaihda kuvasuhdetta (*Oletus* ➔ *16:9* ➔ *4:3* ➔ *16:10* ➔ *21:9* ➔ *Sovita ruutuun*) |
 | **`A`** | Vaihda ääniraitaa |
-| **`S`** | Tekstitysvalikko (pääikkunassa) tai vaihda pää- ja sivuikkuna päittäin (sivuikkunassa) |
+| **`S`** | Vaihda tekstitysraitaa *(pääikkunassa)* / Vaihda pää- ja PiP-ikkuna päittäin *(PiP-ikkunan ollessa aktiivinen)* |
+
+---
+
+## 8. Järjestelmävaatimukset
+
+- **Käyttöjärjestelmä:** Windows 10 (64-bit) tai Windows 11 (64-bit)
+- **Suoritin:** Nykyaikainen kaksiytiminen x64-suoritin (Intel / AMD)
+- **Muisti:** 4 Gt RAM (8 Gt suositeltu 4K-suoratoistolle)
+- **Levytila:** ~300 Mt vapaata tilaa (sekä lisätilaa käytettäessä paikallista DVR-tallennusta)
+- **Näyttö:** Vähintään 1280×720 (Full HD tai 4K suositeltu)
+- **Verkko:** Laajakaistayhteys sujuvaan suoratoistoon
+
+---
+
+## 9. Turvallisuus, yksityisyys ja tuki
+
+TeeVee Player on **itsenäinen Windows-työpöytäsovellus** ilman mainoksia, seurantakoodeja tai telemetriaa. Kaikki soittolistasi, tunnuksesi, EPG-välimuistisi ja tallenteesi pysyvät paikallisesti omalla Windows-tietokoneellasi (`%LOCALAPPDATA%\TeeVeePlayer`). Microsoft Store -paketti on Microsoftin allekirjoittama eikä aiheuta Windows SmartScreen -varoituksia.
+
+- 🛒 **Microsoft Store:** [TeeVee Player Store-sivu](https://apps.microsoft.com/detail/9P408HBRG545)
+- 🌐 **Viralliset kotisivut:** [teevee-player.netlify.app](https://teevee-player.netlify.app)
+- 🔒 **Tietosuojaseloste:** [teevee-player.netlify.app/privacy.html](https://teevee-player.netlify.app/privacy.html#fi)
+- ✉️ **Tukisähköposti:** [teevee.jannejb@gmail.com](mailto:teevee.jannejb@gmail.com)
