@@ -4,17 +4,16 @@
 
 # TeeVee Player
 
-### The fast, sleek, standalone desktop IPTV player for Windows 10 & 11
+### The fast, sleek, native IPTV player for Windows 10 & 11
 
-[![Release](https://img.shields.io/github/v/release/borgjanne-cmd/TeeVee-Player?style=for-the-badge&color=0284c7)](https://github.com/borgjanne-cmd/TeeVee-Player/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue?style=for-the-badge&logo=windows)](https://github.com/borgjanne-cmd/TeeVee-Player/releases/latest)
-[![Kotlin](https://img.shields.io/badge/Kotlin-2.0-7f52ff?style=for-the-badge&logo=kotlin)](https://kotlinlang.org/)
-[![Compose](https://img.shields.io/badge/Compose-Multiplatform-4285F4?style=for-the-badge&logo=jetpackcompose)](https://www.jetbrains.com/lp/compose-multiplatform/)
-[![Security](https://img.shields.io/badge/Security-VirusTotal%20Clean-10b981?style=for-the-badge&logo=virustotal)](https://www.virustotal.com/)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20App-0284c7?style=for-the-badge&logo=microsoft)](https://apps.microsoft.com/detail/9P408HBRG545)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0ea5e9?style=for-the-badge&logo=windows)](https://apps.microsoft.com/detail/9P408HBRG545)
+[![Model](https://img.shields.io/badge/Free%20%2B%20Pro-One--Time%20Upgrade-10b981?style=for-the-badge)](https://apps.microsoft.com/detail/9P408HBRG545)
+[![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-None-6366f1?style=for-the-badge)](https://apps.microsoft.com/detail/9P408HBRG545)
 
 <br/>
 
-[📥 **Download Latest Windows Installer (.msi)**](https://github.com/borgjanne-cmd/TeeVee-Player/releases/latest) &nbsp;&bull;&nbsp;
+[📥 **Get it from Microsoft Store**](https://apps.microsoft.com/detail/9P408HBRG545) &nbsp;&bull;&nbsp;
 [🌐 **Official Website**](https://teevee-player.netlify.app) &nbsp;&bull;&nbsp;
 [📝 **Changelog**](CHANGELOG.md) &nbsp;&bull;&nbsp;
 [🇫🇮 **Suomeksi**](KAYTTOOHJE.md)
@@ -25,106 +24,102 @@
 
 ## 📸 Screenshots
 
-### 📺 Live TV & Player View
-Featuring dark glassmorphism styling, instant channel surfing, and real-time playback controls:
+### 📺 Live TV, Movies & Playback View
+Clean dark interface with instant channel surfing, hardware-accelerated playback, and intuitive bottom controls:
 
-![TeeVee Player Live Stream](docs/screenshots/player_screenshot.png)
-
-<br/>
-
-### 📅 Multi-Channel TV Guide (EPG Timeline) & 🔒 Customization & Parental PIN
-Browse your channel group's schedule side-by-side or customize your channel lineups with drag-and-drop and PIN protection:
-
-| 📅 Multi-Channel TV Guide (EPG) | 🔒 Channel Customization & Parental PIN |
-|:---:|:---:|
-| <img src="docs/screenshots/epg_screenshot.png" width="450" alt="Multi-Channel TV Guide EPG Timeline" /> | <img src="docs/screenshots/customization_screenshot.png" width="450" alt="Channel and Group Customization & Parental Lock" /> |
+![TeeVee Player Playback View](docs/screenshots/player_image1.png)
 
 <br/>
 
-### 🎬 Movies (VOD & Trailers), 🍿 TV Series & ⚡ Instant Search
-Rich metadata, official movie trailers, active subtitles, and lightning-fast search across tens of thousands of channels:
+### 📅 Multi-Channel EPG `[PRO]`, Customization `[PRO]` & Live DVR `[PRO]`
+Explore 7-day group schedules side-by-side, reorder and PIN-lock your channels, or inspect EPG details and record live streams directly to disk:
 
-| 🎬 Movie Details & Trailer | 🍿 TV Series & Subtitles | ⚡ Real-Time Instant Search |
+| 📅 Multi-Channel TV Guide (EPG) `[PRO]` | 🔒 Channel Customization & PIN `[PRO]` | ⏺️ Live TV Info & DVR Recording `[PRO]` |
 |:---:|:---:|:---:|
-| <img src="docs/screenshots/movies_screenshot.png" width="300" alt="Movie Details and Trailer" /> | <img src="docs/screenshots/series_screenshot.png" width="300" alt="TV Series and Subtitles" /> | <img src="docs/screenshots/search_screenshot.png" width="300" alt="Instant Search" /> |
+| <img src="docs/screenshots/epg_image2.png" width="300" alt="Multi-Channel TV Guide EPG Timeline" /> | <img src="docs/screenshots/settings_image4.png" width="300" alt="Channel and Group Customization & Parental Lock" /> | <img src="docs/screenshots/info_image3.png" width="300" alt="Live TV Channel Details and DVR Recording" /> |
+
+---
+
+## 💎 Free vs. Pro
+
+Start using TeeVee Player completely **free** with **no ads, no tracking, and no time limits**. Unlock power-user tools anytime with a **single one-time Pro purchase** inside the app via Microsoft Store—no subscriptions, and your license is tied to your Microsoft account across all your Windows PCs.
+
+| Feature | TeeVee Player Free | TeeVee Player Pro (One-Time Purchase) |
+| :--- | :---: | :---: |
+| **Playlists (M3U / M3U8 URL, Local File, Xtream Codes)** | 1 custom playlist (+ replace demo) | **Unlimited playlists** |
+| **XMLTV Program Guide (EPG)** | 1 source (Now / Next + background refresh) | **Unlimited sources + Multi-Channel 7-Day Timeline** |
+| **Live TV, Movies, Series & 7-Day Catchup** | ✅ Included | ✅ Included |
+| **Instant Search, Favorites, Watch History & Resume** | ✅ Included | ✅ Included |
+| **Direct3D11 4K GPU Acceleration, F11 Fullscreen & F10 Mini** | ✅ Included | ✅ Included |
+| **Built-in Subtitles (`DVB`, `Teletext`, `SRT`, `WebVTT`) & Trailers** | ✅ Included | ✅ Included |
+| **Backup & Restore Settings/Playlists/Ordering (`.json`)** | ✅ Included | ✅ Included |
+| **Multi-Channel EPG Timeline Grid + Posters & Synopses** | — | ✅ **PRO** |
+| **Channel & Group Customization (Reorder, Rename, Hide) & PIN Lock** | — | ✅ **PRO** |
+| **Local Live TV DVR Recording & Scheduling (`.ts`)** | — | ✅ **PRO** |
+| **Picture-in-Picture (PiP) Dual-Stream Floating Window** | — | ✅ **PRO** |
+| **Chromecast / Google Cast Wireless Streaming with Subtitles** | — | ✅ **PRO** |
+| **OpenSubtitles On-the-Fly Search & Download** | — | ✅ **PRO** |
+| **All Future Pro Updates Included (No Subscriptions)** | — | ✅ **Included** |
+
+> 💡 **Note:** In-app Microsoft Store Pro purchases are available only in the **Microsoft Store installation**.
 
 ---
 
 ## ✨ Key Features
 
 - **⚡ Native Desktop Performance & Instant Startup:**
-  - Built with **Kotlin Multiplatform + Jetpack Compose for Desktop**.
-  - Powered by **LibVLC 3.0.24 (FFmpeg 8)** with native **Direct3D11 GPU hardware acceleration**.
-  - **Lightning-fast startup:** Parallelized background initialization (`Dispatchers.IO`), memory-mapped SQLite (`PRAGMA mmap_size`), and zero artificial splash delays—launches ready for playback in an instant even with massive 100,000+ channel playlists.
-
-- **📡 Google Cast & Chromecast Support:**
-  - Cast any live TV stream, movie, or TV series episode directly to your big screen (**Chromecast, Android TV, Google TV, Nest Hub**).
-  - Lazy mDNS device discovery scans your local network only when requested, keeping network traffic silent.
-  - Built-in lightweight media server serves synchronized subtitles (WebVTT) and proxies streams seamlessly to your Cast devices.
+  - Built with **Kotlin + JetBrains Compose Multiplatform Desktop**—no sluggish browser/Electron wrapper.
+  - Powered by **LibVLC 3.0.24** with native **Direct3D11 GPU hardware acceleration** for smooth 4K playback and minimal CPU load.
+  - **Fast startup & memory:** Parallelized background initialization (`Dispatchers.IO`) and local SQLite indexing filter 50,000+ items effortlessly. Remembers your preferred window size and position automatically between sessions.
 
 - **📺 Complete IPTV & Media Protocol Support:**
-  - Seamlessly streams **HLS (.m3u8), MPEG-TS, RTMP, RTSP**, and direct video files (**MP4, MKV, AVI**).
-  - Handles variable bitrates, live DVR buffers, and network reconnects automatically.
-  - Dedicated **channel zapping buttons (|◄ / ►|)** for instant channel-hopping.
+  - Seamlessly streams **HLS (`.m3u8`), MPEG-TS, RTMP, RTSP**, and direct video files (`MP4`, `MKV`, `AVI`) via **M3U URLs, local files, or Xtream Codes API**.
+  - Dedicated **channel zapping buttons (`|◄` / `►|`)** for instant live channel hopping.
+  - Background playlist and EPG synchronization plus `.json` backup export/import preserving custom channel ordering.
 
-- **📅 Multi-Channel Electronic Program Guide (EPG):**
-  - Integrated XMLTV guide showing currently playing and upcoming shows with live progress bars.
-  - **Multi-Channel Timeline Guide:** Dedicated desktop window view for any Live TV group with side-by-side channel columns, 7-day schedule browser, automatic program cover art (Wikipedia, TVMaze, Cinemeta), detailed synopses, and a one-click "Now" button.
-  - High-speed fuzzy search across all channels, categories, and program titles.
+- **📅 Electronic Program Guide (EPG) & Multi-Channel Timeline `[PRO]`:**
+  - Free includes 1 XMLTV source showing Now/Next progress bars directly in the channel list.
+  - **`[PRO]` Multi-Channel Timeline Guide:** Dedicated desktop window for any Live TV group with side-by-side channel columns, 7-day schedule browser, automatic program artwork (Wikipedia, TVMaze, Cinemeta), synopses, catchup playback, and a one-click **"Now"** button.
 
-- **⏺️ Local DVR Recording & Scheduling (Optional):**
-  - Record live TV broadcasts directly to your computer with one click from the player bar, channel info dialog, or TV guide.
-  - Schedule upcoming shows from the Multi-Channel TV Guide (marked with a `REC` badge) with configurable end-padding (0–10 min).
-  - Watch and record the same channel simultaneously without interruptions, even on single-connection IPTV accounts.
-  - Browse completed recordings in a dedicated *Recordings* view at the top of the group list (all DVR controls remain hidden unless a recording folder is configured).
+- **⏺️ Local Live TV DVR Recording & Scheduling (`.ts`) `[PRO]`:**
+  - Record live broadcasts instantly from the player bar, channel info dialog, or EPG guide directly to local `.ts` files.
+  - Schedule upcoming broadcasts straight from the Multi-Channel TV Guide (`REC`).
+  - Integrated stream relay lets you watch and record the same channel simultaneously without interruptions, even on single-connection IPTV accounts, while preventing Windows sleep during active recordings.
 
-- **🔒 Channel & Group Customization & Parental Control:**
-  - Full drag-and-drop reordering with smooth list auto-scrolling.
-  - Fast batch management: select multiple channels (with Shift-multiselect) to hide, move, or reset.
-  - Rename channels and groups with custom display names.
-  - 4-digit **Parental PIN lock** to restrict adult categories or sensitive channels.
+- **🔒 Channel & Group Customization & Parental Control `[PRO]`:**
+  - Full drag-and-drop reordering with smooth list auto-scrolling and quick position buttons.
+  - Fast batch management with Shift-multiselect to hide, move, or reset multiple items at once.
+  - Rename channels and groups, or lock sensitive categories with a 4-digit **Parental PIN**.
 
-- **🍿 Movies, Series & Official Trailers:**
-  - Comprehensive details dialog with synopsis, year, category, and cover artwork.
-  - **Official trailer playback:** Launch YouTube/web trailers with a single click.
-  - Smart playback memory automatically remembers the exact second where you paused.
-  - Multilingual subtitle support (DVB, Teletext, SRT, WebVTT) with quick timing sync adjustment.
+- **🍿 Movies, Series, Trailers & Subtitles:**
+  - Rich VOD details dialog with synopsis, cover artwork, one-click official trailers in your browser, and exact-second playback resume.
+  - **Built-in Subtitles (Free):** Full support for embedded **DVB, Teletext, SRT, and WebVTT** tracks with quick timing sync controls.
+  - **`[PRO]` OpenSubtitles Search:** Search and download external subtitles on the fly for movies, series, and Chromecast playback.
 
-- **⏪ 7-Day Catchup TV (Arkisto / Timeshift):**
-  - Watch previously aired programs on supported channels with full time-shift and seek controls (supports Xtream Codes & Flussonic protocols).
+- **⏪ 7-Day Catchup TV (Archive / Timeshift):**
+  - Watch previously aired programs on supported channels with full seek controls (Xtream Codes & Flussonic).
 
-- **🖼️ Picture-in-Picture & Dual-Stream Playback:**
-  - Watch two channels simultaneously using an independent, always-on-top floating PiP window.
-  - Fully resizable by dragging the corner handle (`///`) or toggling between compact (`480×330`) and large (`720×480`) presets.
-  - Dedicated independent volume and mute controls for both players (sidetracks WASAPI conflicts via software volume scaling).
-  - One-click channel swap (`⇄` / `S` key) to seamlessly switch content between main and PiP windows.
-  - GPU-accelerated Direct3D11 rendering with dedicated 3000ms jitter buffer and late-frame dropping for butter-smooth playback.
+- **🖼️ Picture-in-Picture (PiP) & Dual-Stream Playback `[PRO]`:**
+  - Watch two channels simultaneously in an independent, always-on-top floating PiP window.
+  - Freely resizable by dragging the corner handle (`///`) or toggling compact (`480×330`) and large (`720×480`) presets.
+  - Dedicated independent volume/mute controls and one-click channel swap (`⇄` or `S` when the PiP window is focused).
 
-- **📑 Smart Multi-Playlist Management:**
-  - Add unlimited playlists via **M3U / M3U8 URLs, local playlist files, or Xtream Codes API**.
-  - Instant one-click switching between playlists directly from the top bar.
-  - Automatic background synchronization keeping channel lists and EPG up to date.
+- **📡 Google Cast & Chromecast Support `[PRO]`:**
+  - Cast live TV channels, movies, or series directly to **Chromecast, Android TV, Google TV, and Nest Hub**.
+  - On-demand local mDNS discovery and built-in WebVTT media server for synchronized subtitles on TV.
 
-- **🖥️ Desktop-Centric Polish:**
-  - One-click Fullscreen (`F11` / `F`) and Compact mini-player mode (`F10`).
-  - Automatic Windows **sleep & screensaver prevention** during video playback (`SetThreadExecutionState`).
-  - Aspect ratio cycling (`16:9`, `4:3`, `16:10`, `Fill`, `Default`).
-  - Comprehensive keyboard shortcuts for living-room or desktop control.
-
-- **🔒 100% Private & Standalone:**
-  - **No external dependencies:** Fully standalone package with embedded custom JRE runtime and bundled LibVLC. No separate Java or VLC installations needed!
-  - **Your data stays local:** No user tracking, no telemetry, no cloud accounts required. Your playlist credentials and history remain strictly on your machine.
+- **🖥️ Desktop Polish & Privacy:**
+  - One-click Fullscreen (`F11` / `F`), Compact Mini-Player (`F10`), automatic cursor auto-hide over video, aspect ratio cycling (`16:9`, `4:3`, `16:10`, `21:9`, `Fill`, `Default`), and Windows sleep prevention during playback.
+  - **Private & Ad-Free:** No ads, no tracking SDKs, no telemetry, and no cloud accounts. All playlists and credentials stay strictly local in `%LOCALAPPDATA%\TeeVeePlayer`.
 
 ---
 
-## 🛡️ Security & Safe Downloads (VirusTotal Verified)
+## 🛡️ Security & Microsoft Store Distribution
 
-Because TeeVee Player is an independent open-source project without a costly corporate code-signing certificate, Windows SmartScreen may display an informational alert (*"Windows protected your PC"*) upon first launch.
-
-To ensure complete peace of mind, **every official release package is pre-scanned on VirusTotal**:
-- ✅ **100% Clean:** 0/70+ security vendors detect any threat.
-- 🛡️ **Verification:** Each GitHub Release note contains a direct link to its clean VirusTotal analysis report.
-- 🔓 **To install on Windows:** Click *More info* ➔ *Run anyway*.
+TeeVee Player is an **independent Windows desktop project** distributed directly through the official **Microsoft Store**:
+- **Signed by Microsoft:** Every package is verified and signed by Microsoft (`MSIX`)—no Windows SmartScreen warnings.
+- **Clean Install & Uninstall:** Installs cleanly in one click with bundled LibVLC and runtime dependencies, and removes cleanly without leaving system clutter.
+- **Seamless Updates:** Microsoft Store delivers updates safely in the background, and TeeVee Player's built-in update indicator notifies you right in the top bar whenever a new version is ready.
 
 ---
 
@@ -139,34 +134,34 @@ To ensure complete peace of mind, **every official release package is pre-scanne
 | <kbd>Down</kbd> | Decrease volume (-5%) |
 | <kbd>M</kbd> | Toggle Mute |
 | <kbd>A</kbd> | Cycle audio tracks |
-| <kbd>S</kbd> | Cycle subtitle tracks |
-| <kbd>C</kbd> | Cycle aspect ratio (16:9, 4:3, Fill...) |
+| <kbd>S</kbd> | Cycle subtitle tracks *(in main window)* / Swap main & PiP channels *(when PiP window is active)* |
+| <kbd>C</kbd> | Cycle aspect ratio (Default, 16:9, 4:3, 16:10, 21:9, Fill) |
 | <kbd>F11</kbd> / <kbd>F</kbd> | Toggle Fullscreen |
 | <kbd>F10</kbd> | Toggle Compact Mini-Player |
-| <kbd>Esc</kbd> | Exit fullscreen or dismiss modal dialogs |
+| <kbd>Esc</kbd> | Exit fullscreen, compact mode, close dialogs, or close PiP window |
 
 ---
 
 ## 🚀 Getting Started
 
-### 1. Download & Install
-1. Head over to the [**Latest GitHub Release**](https://github.com/borgjanne-cmd/TeeVee-Player/releases/latest).
-2. Download `TeeVee-Player-<version>.msi`.
-3. Double-click to run the installer and launch **TeeVee Player** from your Start menu or desktop shortcut.
+### 1. Install in One Click from Microsoft Store
+1. Open [**TeeVee Player on Microsoft Store**](https://apps.microsoft.com/detail/9P408HBRG545).
+2. Click **Get** / **Install**. The signed MSIX package includes everything needed (no external Java or VLC setup required).
+3. Launch **TeeVee Player** from your Start menu.
 
-### 2. Add Your Playlist
-1. On first launch, click **+ Add Playlist** (or try out the preloaded demo channels).
-2. Choose your input method:
-   - **M3U / M3U8 URL:** Enter your streaming provider's link.
-   - **Local File:** Select a `.m3u` or `.m3u8` playlist file from your hard drive.
-   - **Xtream Codes:** Enter Server URL, Username, and Password for full Live, VOD, Series & Catchup support.
-3. Enjoy your channels with instant search and category browsing!
+### 2. Connect Your Playlist
+1. Click **+ Add Playlist** (or try the built-in Demo TV channels first).
+2. Choose your source:
+   - **M3U / M3U8 URL:** Paste your IPTV provider's playlist URL.
+   - **Local File:** Select a `.m3u` or `.m3u8` file from your PC.
+   - **Xtream Codes:** Enter Server URL, Username, and Password for Live TV, Movies, Series, and Catchup.
+3. Enjoy smooth playback—and optionally unlock Pro tools anytime from inside the app via Microsoft Store.
 
 ---
 
 ## 🌐 Supported Languages
 
-TeeVee Player automatically detects your Windows system language and allows changing it anytime from the top bar:
+TeeVee Player detects your Windows language automatically and lets you switch anytime in Settings:
 - 🇬🇧 **English**
 - 🇫🇮 **Suomi**
 - 🇸🇪 **Svenska**
@@ -176,18 +171,20 @@ TeeVee Player automatically detects your Windows system language and allows chan
 ## 💻 System Requirements
 
 - **Operating System:** Windows 10 (64-bit) or Windows 11 (64-bit)
-- **Processor:** Any modern dual-core x64 CPU (Intel / AMD)
-- **Memory:** 4 GB RAM (8 GB recommended for heavy 4K streams)
-- **Storage:** ~300 MB free disk space
+- **Processor:** Modern dual-core x64 CPU (Intel / AMD)
+- **Memory:** 4 GB RAM (8 GB recommended for 4K streams)
+- **Storage:** ~300 MB free disk space (additional space required if using local DVR recording)
 - **Display:** 1280×720 minimum resolution (Full HD or 4K recommended)
-- **Network:** Broadband Internet connection for smooth live and VOD streaming
+- **Network:** Broadband Internet connection for live and VOD streaming
 
 ---
 
-## 💬 Contact & Support
+## 💬 Contact, Privacy & Support
 
 Have questions, feedback, or feature suggestions?
+- 🛒 **Microsoft Store:** [TeeVee Player Store Page](https://apps.microsoft.com/detail/9P408HBRG545)
 - 🌐 **Official Website:** [teevee-player.netlify.app](https://teevee-player.netlify.app)
+- 🔒 **Privacy Policy:** [teevee-player.netlify.app/privacy.html](https://teevee-player.netlify.app/privacy.html#en)
 - ✉️ **Email Support:** [teevee.jannejb@gmail.com](mailto:teevee.jannejb@gmail.com)
 
 <br/>
@@ -197,5 +194,3 @@ Have questions, feedback, or feature suggestions?
 *Built with [JetBrains Compose Multiplatform](https://www.jetbrains.com/lp/compose-multiplatform/) & [LibVLC / VideoLAN](https://www.videolan.org/).*
 
 </div>
-
-<!-- latest-release: v.1.4.2 -->
